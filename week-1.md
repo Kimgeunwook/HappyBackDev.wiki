@@ -62,3 +62,42 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033622-f2ccc802-c45e-4472-81b9-4aa3bd3305ac.PNG" width="48%" height="27%"  ></p>
 </details> 
 
+#  3.영속성 관리        
+<details markdown="1">   
+<summary>1. 영속성 컨텍스트란?</summary>  
+
+
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033624-095f0bef-82d8-44de-be49-0edb0470caa9.PNG" width="48%" height="27%"  ></p>
+</details> 
+
+<details markdown="1">   
+<summary>2. 영속성 컨텍스트에서 생명주기</summary>  
+
+
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033660-dd8056fd-c447-4e25-9ecd-c3fa2e8e34f1.PNG" width="64%" height="36%"  ></p>
+</details> 
+
+<details markdown="1">   
+<summary>3. 저장 및 조회(Persist and find)</summary>  
+
+###  - persist시 영속성 컨텍스트의 1차 캐시에 저장한다.  
+###  - find시 영속성 컨텍스트에 존재하면 1차 캐시에서 데이터를 가져오고 없으면 DB의 데이터를 1차 캐시로 가져온다.   
+
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033663-c97f9fd9-31c3-40af-827b-d7fdba33c7f9.PNG" width="80%" height="45%"  ></p>
+</details> 
+
+<details markdown="1">   
+<summary>4. 실제 데이터베이스에 쿼리를 날리는 시점</summary>  
+
+
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033666-02392c6c-55b5-4783-a527-3e9711e8f943.PNG" width="64%" height="36%"  ></p>
+</details> 
+
+
+<details markdown="1">   
+<summary>5. 더티 체크</summary>  
+
+##  1차 캐시의 스냅샷과 변경된 데이터를 비교하여 쓰기 지연 저장소에 로딩시키고 COMMIT발생시 실질적으로 디비에 FLUSH한다.   
+
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033650-327f43bd-184d-4ce9-a44a-d71b48be6efc.PNG" width="64%" height="36%"  ></p>
+</details>  
