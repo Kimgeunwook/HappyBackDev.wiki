@@ -7,7 +7,7 @@
 <details markdown="1">   
  
 <summary>MyBatis 설정 과정 자세히 보기</summary>  
-## 1.3 MM   
+ ## 1.3 MM     
 ## 1.3 MyBatis 설정 
   
 ```    
