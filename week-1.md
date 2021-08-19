@@ -27,7 +27,7 @@
 
 ##  DB에서 데이터를 가져올때 객체간 그래프 이동을 예측해야한다.   
 
-<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033585-be3e8999-4c38-4403-8721-46c2de7ed604.PNG" width="48%" height="27%"  ></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033585-be3e8999-4c38-4403-8721-46c2de7ed604.PNG" width="64%" height="36%"  ></p>
 </details> 
   
 #  2. JPA 소개        
@@ -51,7 +51,7 @@
 
 ##  기존의 SQL매퍼처럼 상속관계에서 여러번 쿼리를 날리는 비효율적인 상황이 없어졌다.   
 
-<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033620-79df9fed-ffdf-4421-b81b-9c478a18153e.PNG" width="48%" height="27%"  ></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033620-79df9fed-ffdf-4421-b81b-9c478a18153e.PNG" width="64%" height="36%"  ></p>
 </details> 
 
 <details markdown="1">   
