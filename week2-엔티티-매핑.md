@@ -8,7 +8,8 @@
 1. @Entity : jpa가 관리하는 클래스
 1. @Table : 엔티티와 매핑할 테이블 지정
 
-### 데이터베이스 스키마 자동 생성 (관련하여 갖가지 속성이 지정되어 이쓴 설정 파일: `resources > persistence.xml`)
+### 데이터베이스 스키마 자동 생성 
+(관련하여 갖가지 속성이 지정되어 이쓴 설정 파일: `resources > persistence.xml`)
 1. @Entity를 기반으로 어플리케이션 실행 시점에 적절한 DDL(`CREATE,ALTER, DROP,TRUNCATE`)이 자동 생성됨.
    1. DDL 은 미리 설정해둔 데이터방언 `hibernate.dialect` (ex.`H2Dialect`, `OracleDialect`) 에 따라 적절한 문자열로 표현됨. ex. varchar는 오라클에선 varchar2이고, h2에서는 varchar인데 이런거 알아서 설정해준다는 말임)
 1. 자동으로 생성되면 편할 것 같지만..!!(편하기는 함) 실무에서는 주의해야할 것들이 있음
