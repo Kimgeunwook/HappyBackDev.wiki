@@ -43,6 +43,17 @@
 </details> 
 
 
+#  2. @MappedSuperclass        
+<details markdown="1">   
+<summary>1. 기본 구조</summary>  
 
+##  공통 매핑 정보가 필요할때 사용.  
+
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/133952000-39e77636-db2b-4d86-85dd-cca61635c335.PNG" width="64%" height="36%"  ></p>  
+
+- 상속 관계 매핑이 아니다.    
+- 엔티티가 아니고 테이블이 아니다.    
+- 단지 매핑 정보만 제공하는 것    
+</details> 
 
 
