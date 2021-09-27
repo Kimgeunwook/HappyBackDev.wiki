@@ -82,6 +82,7 @@ A. 즉시로딩을 사용했을 때의 치명적 단점들이 많음
 - 타입
   - ALL: 모두 적용
   - PERSIST: 영속(저장 시에만) << (01님은) 단일 entity에 종속적인 연관관계가 있다면 자주씀. 삭제는 같이 처리되면 위험할 수 도 있으니 저장 설정 주로 쓰심.
+    <p><img src="https://user-images.githubusercontent.com/48347010/134854996-0ad2ee5e-ab41-4461-82c9-af008cf7003d.png" width="48%" height="27%"  ></p>  
   - REMOVE: 삭제
   - MERGE: 병합 (설명 x)
   - REFRESH: refresh (설명 x)
