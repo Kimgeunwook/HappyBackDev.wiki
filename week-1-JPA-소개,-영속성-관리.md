@@ -99,5 +99,5 @@
 
 ##  1차 캐시의 스냅샷과 변경된 데이터를 비교하여 쓰기 지연 저장소에 로딩시키고 COMMIT발생시 실질적으로 디비에 FLUSH한다.   
 
-<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033650-327f43bd-184d-4ce9-a44a-d71b48be6efc.PNG" width="64%" height="36%"  ></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033650-327f43bd-184d-4ce9-a44a-d71b48be6efc.PNG" width="80%" height="45%"  ></p>
 </details>  
