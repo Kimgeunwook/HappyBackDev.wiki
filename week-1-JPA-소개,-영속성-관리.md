@@ -74,7 +74,7 @@
 <summary>2. 영속성 컨텍스트에서 생명주기</summary>  
 
 
-<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033660-dd8056fd-c447-4e25-9ecd-c3fa2e8e34f1.PNG" width="64%" height="36%"  ></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033660-dd8056fd-c447-4e25-9ecd-c3fa2e8e34f1.PNG" width="80%" height="50%"  ></p>
 </details> 
 
 <details markdown="1">   
