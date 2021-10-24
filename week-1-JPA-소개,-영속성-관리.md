@@ -19,7 +19,7 @@
 
 ##  상속 관계의 멤버를 테이블에 매핑해서 INSERT하려면 쿼리를 여러번 날려야한다.   
 
-<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033580-7b7a6edb-ed52-410b-b764-b4a3649c1146.PNG" width="48%" height="27%"  ></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/48399897/130033580-7b7a6edb-ed52-410b-b764-b4a3649c1146.PNG" width="100%" height="100%"  ></p>
 </details> 
 
 <details markdown="1">   
